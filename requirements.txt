@@ -1,0 +1,6 @@
+customtkinter
+cryptography
+SQLAlchemy
+bcrypt
+qrcode
+Pillow
